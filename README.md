@@ -5,8 +5,6 @@
 
 <!-- Connection ports: original destinations preserved -->
 <p align="center">
-  <a href="https://wa.me/qr/L4NBPBFEZE2OL1">WhatsApp</a>
-  &nbsp;·&nbsp;
   <a href="https://www.instagram.com/abdoabozena1?igsh=OWFjYmt4OXVhNmRv">Instagram</a>
   &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/abdelrahman-abozena">LinkedIn</a>
