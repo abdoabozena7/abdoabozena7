@@ -1,6 +1,6 @@
 <!-- ====== Animated Profile Header ====== -->
 <p align="center">
-  <img src="./hero.svg" alt="Abdelrahman Abozena — a visual problem-solving loop" width="100%" />
+  <img src="./hero.svg" alt="Abdelrahman Abozena — self-building header" width="100%" />
 </p>
 
 <!-- ====== Social Links ====== -->
