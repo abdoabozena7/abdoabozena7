@@ -1,62 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-labelledby="title desc">
-  <title id="title">Abdelrahman Abozena</title>
-  <desc id="desc">Nine blocks form a line except for one green block. Moving the outlier fails; instead the other blocks reorganize around it. The scene resolves into the name Abdelrahman Abozena. Nine-second loop.</desc>
-  <!-- Transparent canvas; self-contained SVG, no scripts or external resources. -->
-  <g opacity="0">
-    <animate attributeName="opacity" dur="9s" repeatCount="indefinite" keyTimes="0;0.04;0.58;0.65;0.97;1" values="0;1;1;0;0;0"/>
-    <g>
-      <g transform="translate(416 72)">
-        <rect width="32" height="32" rx="3" fill="#8b949e" opacity="0.45"/>
-        <animateTransform attributeName="transform" type="translate" additive="sum" dur="9s" repeatCount="indefinite" keyTimes="0;0.10;0.18;0.23;0.30;0.39;0.53;0.61;0.68;0.92;0.98;1" values="0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0"/>
-      </g>
-      <g transform="translate(458 72)">
-        <rect width="32" height="32" rx="3" fill="#8b949e" opacity="0.45"/>
-        <animateTransform attributeName="transform" type="translate" additive="sum" dur="9s" repeatCount="indefinite" keyTimes="0;0.10;0.18;0.23;0.30;0.39;0.53;0.61;0.68;0.92;0.98;1" values="0 0;0 0;0 0;0 0;0 0;0 0;0 18;0 18;0 18;0 18;0 0;0 0"/>
-      </g>
-      <g transform="translate(500 72)">
-        <rect width="32" height="32" rx="3" fill="#8b949e" opacity="0.45"/>
-        <animateTransform attributeName="transform" type="translate" additive="sum" dur="9s" repeatCount="indefinite" keyTimes="0;0.10;0.18;0.23;0.30;0.39;0.53;0.61;0.68;0.92;0.98;1" values="0 0;0 0;0 0;0 0;0 0;0 0;0 34;0 34;0 34;0 34;0 0;0 0"/>
-      </g>
-      <g transform="translate(542 72)">
-        <rect width="32" height="32" rx="3" fill="#8b949e" opacity="0.45"/>
-        <animateTransform attributeName="transform" type="translate" additive="sum" dur="9s" repeatCount="indefinite" keyTimes="0;0.10;0.18;0.23;0.30;0.39;0.53;0.61;0.68;0.92;0.98;1" values="0 0;0 0;0 0;0 0;0 0;0 0;0 44;0 44;0 44;0 44;0 0;0 0"/>
-      </g>
-      <g transform="translate(584 72)">
-        <rect width="32" height="32" rx="3" fill="#3FB950" opacity="1"/>
-        <animateTransform attributeName="transform" type="translate" additive="sum" dur="9s" repeatCount="indefinite" keyTimes="0;0.10;0.18;0.23;0.30;0.39;0.53;0.61;0.68;0.92;0.98;1" values="0 50;0 50;0 17;0 50;0 50;0 50;0 50;0 50;0 50;0 50;0 50;0 50"/>
-      </g>
-      <g transform="translate(626 72)">
-        <rect width="32" height="32" rx="3" fill="#8b949e" opacity="0.45"/>
-        <animateTransform attributeName="transform" type="translate" additive="sum" dur="9s" repeatCount="indefinite" keyTimes="0;0.10;0.18;0.23;0.30;0.39;0.53;0.61;0.68;0.92;0.98;1" values="0 0;0 0;0 0;0 0;0 0;0 0;0 44;0 44;0 44;0 44;0 0;0 0"/>
-      </g>
-      <g transform="translate(668 72)">
-        <rect width="32" height="32" rx="3" fill="#8b949e" opacity="0.45"/>
-        <animateTransform attributeName="transform" type="translate" additive="sum" dur="9s" repeatCount="indefinite" keyTimes="0;0.10;0.18;0.23;0.30;0.39;0.53;0.61;0.68;0.92;0.98;1" values="0 0;0 0;0 0;0 0;0 0;0 0;0 34;0 34;0 34;0 34;0 0;0 0"/>
-      </g>
-      <g transform="translate(710 72)">
-        <rect width="32" height="32" rx="3" fill="#8b949e" opacity="0.45"/>
-        <animateTransform attributeName="transform" type="translate" additive="sum" dur="9s" repeatCount="indefinite" keyTimes="0;0.10;0.18;0.23;0.30;0.39;0.53;0.61;0.68;0.92;0.98;1" values="0 0;0 0;0 0;0 0;0 0;0 0;0 18;0 18;0 18;0 18;0 0;0 0"/>
-      </g>
-      <g transform="translate(752 72)">
-        <rect width="32" height="32" rx="3" fill="#8b949e" opacity="0.45"/>
-        <animateTransform attributeName="transform" type="translate" additive="sum" dur="9s" repeatCount="indefinite" keyTimes="0;0.10;0.18;0.23;0.30;0.39;0.53;0.61;0.68;0.92;0.98;1" values="0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0;0 0"/>
-      </g>
-    </g>
-    <!-- The attempted destination and a brief rejection. -->
-    <g opacity="0" fill="none" stroke-linecap="round" stroke-linejoin="round">
-      <rect x="584" y="72" width="32" height="32" rx="3" stroke="#8b949e" stroke-width="1.5" stroke-dasharray="4 4"/>
-      <path d="M600 119 V107" stroke="#8b949e" stroke-width="1.5" stroke-dasharray="2 4"/>
-      <animate attributeName="opacity" dur="9s" repeatCount="indefinite" keyTimes="0;0.09;0.12;0.29;0.34;1" values="0;0;1;1;0;0"/>
-    </g>
-    <g opacity="0" stroke="#CF6670" stroke-width="2.5" stroke-linecap="round">
-      <path d="M595 78 L605 88 M605 78 L595 88"/>
-      <animate attributeName="opacity" dur="9s" repeatCount="indefinite" keyTimes="0;0.19;0.22;0.28;0.33;1" values="0;0;1;1;0;0"/>
-    </g>
-  </g>
-  <g opacity="1">
-    <text x="600" y="117" font-family="Arial, Helvetica, sans-serif" font-size="52" font-weight="600" letter-spacing="-1.5" text-anchor="middle" fill="#7D8590">Abdelrahman Abozena</text>
-    <rect x="595" y="137" width="10" height="10" rx="1.5" fill="#3FB950"/>
-    <animate attributeName="opacity" dur="9s" repeatCount="indefinite" keyTimes="0;0.59;0.68;0.93;0.98;1" values="0;0;1;1;0;0"/>
-    <animateTransform attributeName="transform" type="translate" dur="9s" repeatCount="indefinite" keyTimes="0;0.59;0.68;1" values="0 7;0 7;0 0;0 0"/>
-  </g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+<title id="title">Abdelrahman Abozena</title><desc id="desc">A visual simulation of five cooperating agents constructing, checking, repairing and merging a profile header. Twelve-second loop.</desc>
+<style>text{font-family:Arial,Helvetica,sans-serif}.role{font-size:19px;font-weight:700;letter-spacing:1px;fill:#c9d1d9}.note{font-family:monospace;font-size:15px;fill:#8b949e;letter-spacing:1px}@media(prefers-reduced-motion:reduce){#construction{display:none}#identity{opacity:1!important}}</style>
+<rect width="1200" height="260" rx="12" fill="#0d1117"/>
+<g stroke="#222c35" stroke-width=".6" opacity=".5"><path d="M0 0V260"/><path d="M40 0V260"/><path d="M80 0V260"/><path d="M120 0V260"/><path d="M160 0V260"/><path d="M200 0V260"/><path d="M240 0V260"/><path d="M280 0V260"/><path d="M320 0V260"/><path d="M360 0V260"/><path d="M400 0V260"/><path d="M440 0V260"/><path d="M480 0V260"/><path d="M520 0V260"/><path d="M560 0V260"/><path d="M600 0V260"/><path d="M640 0V260"/><path d="M680 0V260"/><path d="M720 0V260"/><path d="M760 0V260"/><path d="M800 0V260"/><path d="M840 0V260"/><path d="M880 0V260"/><path d="M920 0V260"/><path d="M960 0V260"/><path d="M1000 0V260"/><path d="M1040 0V260"/><path d="M1080 0V260"/><path d="M1120 0V260"/><path d="M1160 0V260"/><path d="M1200 0V260"/><path d="M0 0H1200"/><path d="M0 40H1200"/><path d="M0 80H1200"/><path d="M0 120H1200"/><path d="M0 160H1200"/><path d="M0 200H1200"/><path d="M0 240H1200"/></g>
+<g id="construction" opacity="1"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.000000;0.662500;0.720833;0.958333;1.000000" values="1;1;0;0;1" />
+<path d="M213 54H1047" stroke="#30363d" stroke-width="1.5" stroke-dasharray="3 7"/>
+<g transform="translate(130 35)"><rect x="-83" width="166" height="38" rx="7" fill="#111820" stroke="#30363d"/><rect x="-83" width="166" height="38" rx="7" fill="none" stroke="#3fb950" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.000000;0.025000;0.035833;0.104167;0.120833;1.000000" values="0;0;1;1;0;0" /></rect><circle cx="-58" cy="19" r="4" fill="#8b949e"/><circle cx="-58" cy="19" r="4" fill="#3fb950" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.000000;0.025000;0.035833;0.104167;0.120833;1.000000" values="0;0;1;1;0;0" /></circle><text x="6" y="25" text-anchor="middle" class="role">PLAN</text></g><g transform="translate(365 35)"><rect x="-83" width="166" height="38" rx="7" fill="#111820" stroke="#30363d"/><rect x="-83" width="166" height="38" rx="7" fill="none" stroke="#3fb950" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.000000;0.104167;0.115000;0.191667;0.208333;1.000000" values="0;0;1;1;0;0" /></rect><circle cx="-58" cy="19" r="4" fill="#8b949e"/><circle cx="-58" cy="19" r="4" fill="#3fb950" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.000000;0.104167;0.115000;0.191667;0.208333;1.000000" values="0;0;1;1;0;0" /></circle><text x="6" y="25" text-anchor="middle" class="role">SPLIT</text></g><g transform="translate(600 35)"><rect x="-83" width="166" height="38" rx="7" fill="#111820" stroke="#30363d"/><rect x="-83" width="166" height="38" rx="7" fill="none" stroke="#3fb950" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.000000;0.191667;0.202500;0.400000;0.416667;1.000000" values="0;0;1;1;0;0" /></rect><circle cx="-58" cy="19" r="4" fill="#8b949e"/><circle cx="-58" cy="19" r="4" fill="#3fb950" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.000000;0.191667;0.202500;0.400000;0.416667;1.000000" values="0;0;1;1;0;0" /></circle><text x="6" y="25" text-anchor="middle" class="role">BUILD</text></g><g transform="translate(835 35)"><rect x="-83" width="166" height="38" rx="7" fill="#111820" stroke="#30363d"/><rect x="-83" width="166" height="38" rx="7" fill="none" stroke="#3fb950" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.000000;0.400000;0.410833;0.583333;0.600000;1.000000" values="0;0;1;1;0;0" /></rect><circle cx="-58" cy="19" r="4" fill="#8b949e"/><circle cx="-58" cy="19" r="4" fill="#3fb950" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.000000;0.400000;0.410833;0.583333;0.600000;1.000000" values="0;0;1;1;0;0" /></circle><text x="6" y="25" text-anchor="middle" class="role">CHECK</text></g><g transform="translate(1070 35)"><rect x="-83" width="166" height="38" rx="7" fill="#111820" stroke="#30363d"/><rect x="-83" width="166" height="38" rx="7" fill="none" stroke="#3fb950" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.000000;0.583333;0.594167;0.691667;0.708333;1.000000" values="0;0;1;1;0;0" /></rect><circle cx="-58" cy="19" r="4" fill="#8b949e"/><circle cx="-58" cy="19" r="4" fill="#3fb950" opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.000000;0.583333;0.594167;0.691667;0.708333;1.000000" values="0;0;1;1;0;0" /></circle><text x="6" y="25" text-anchor="middle" class="role">MERGE</text></g>
+<rect x="325" y="116" width="550" height="86" rx="8" fill="#0d1117" stroke="#30363d" stroke-dasharray="5 6"/>
+<g opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.000000;0.033333;0.058333;0.179167;0.204167;1.000000" values="0;0;1;1;0;0" /><path d="M130 75V98H600V116M365 75V98M600 98H835" stroke="#3fb950" stroke-width="1.5" fill="none" stroke-dasharray="5 5"/><text x="600" y="164" text-anchor="middle" class="note">ALLOCATING 3 COMPONENTS</text></g>
+<g opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.000000;0.204167;0.219167;0.675000;0.720833;1.000000" values="0;0;1;1;0;0" /><animateTransform attributeName="transform" type="translate" dur="12s" repeatCount="indefinite" keyTimes="0;0.204167;0.275000;1" values="-219 -72;-219 -72;0 0;0 0"/><rect x="341" y="132" width="136" height="52" rx="5" fill="#131d25" stroke="#34434c"/><text x="349" y="170" font-size="36" font-weight="700" letter-spacing="-1" fill="#e6edf3">ABDEL</text></g><g opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.000000;0.229167;0.244167;0.675000;0.720833;1.000000" values="0;0;1;1;0;0" /><animateTransform attributeName="transform" type="translate" dur="12s" repeatCount="indefinite" keyTimes="0;0.229167;0.312500;1" values="-120 -72;-120 -72;0 0;0 0"/><rect x="477" y="132" width="184" height="52" rx="5" fill="#131d25" stroke="#34434c"/><text x="485" y="170" font-size="36" font-weight="700" letter-spacing="-1" fill="#e6edf3">RAHMAN</text></g><g opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.000000;0.254167;0.269167;0.675000;0.720833;1.000000" values="0;0;1;1;0;0" /><animateTransform attributeName="transform" type="translate" dur="12s" repeatCount="indefinite" keyTimes="0;0.254167;0.366667;1" values="-69 -72;-69 -72;0 0;0 0"/><rect x="661" y="132" width="204" height="52" rx="5" fill="#131d25" stroke="#34434c"/><text x="669" y="170" font-size="36" font-weight="700" letter-spacing="-1" fill="#e6edf3">ABOZENA</text></g>
+<g opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.000000;0.404167;0.426667;0.483333;0.504167;1.000000" values="0;0;1;1;0;0" /><rect x="661" y="132" width="204" height="52" rx="5" fill="none" stroke="#f85149" stroke-width="2"/><path d="M835 74V100H763V132" stroke="#f85149" stroke-dasharray="4 4" fill="none"/><text x="600" y="229" class="note" text-anchor="middle" style="fill:#f85149">CHECK FAILED · ALIGNMENT</text></g>
+<g opacity="0"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.000000;0.504167;0.525000;0.662500;0.683333;1.000000" values="0;0;1;1;0;0" /><rect x="325" y="116" width="550" height="86" rx="8" fill="none" stroke="#3fb950" stroke-width="2"/><path d="M889 156l6 6 12-15" fill="none" stroke="#3fb950" stroke-width="3" stroke-linecap="round"/><text x="600" y="229" class="note" text-anchor="middle" style="fill:#3fb950">3 / 3 COMPONENTS VERIFIED</text></g>
+</g>
+<g id="identity" opacity="1"><animate attributeName="opacity" dur="12s" repeatCount="indefinite" keyTimes="0.000000;0.662500;0.720833;0.958333;1.000000" values="0;0;1;1;0" />
+<text x="600" y="128" text-anchor="middle" font-size="55" font-weight="700" letter-spacing="-1.7" fill="#f0f6fc">Abdelrahman Abozena</text><rect x="595" y="151" width="10" height="10" rx="2" fill="#3fb950"/>
+<path d="M355 170H505M695 170H845" stroke="#30363d" stroke-width="1"/>
+</g></svg>
