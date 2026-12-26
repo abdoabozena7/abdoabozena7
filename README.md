@@ -1,6 +1,8 @@
-<!-- README.exe: source breaks apart and reassembles as an animated identity. -->
 <p align="center">
-  <img src="./hero.svg" alt="Abdelrahman Abozena — the README that escaped its template" width="100%" />
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./intro-still.svg" />
+    <img src="./intro.webp" alt="I am Abdelrahman" width="100%" />
+  </picture>
 </p>
 
 <!-- Connection ports: original destinations preserved -->
